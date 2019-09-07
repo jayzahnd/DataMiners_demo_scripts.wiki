@@ -11,11 +11,19 @@ One feature included into this tech demo is the ability for one to create their 
 The colour code, as listed in TerrainBuilder_02.cs is the following:
 
 Black       (0, 0, 0, 255)         // Impassable
+
 Red         (255, 0, 0, 255)       // Hazard
+
 Dark red    (128, 0, 0, 255)       // Hazard WITH BLOCK on it
+
 Green       (0, 128, 0, 255)       // Clear
+
 Teal green  (0, 128, 128, 255)     // Clear WITH BLOCK on it
+
 Blue        (0, 0, 255, 255)       // Objective area
+
 Grey        (128, 128, 128, 255)   // Rough
+
 Dark grey   (64, 64, 64, 255)      // Rough WITH BLOCK on it
+
 Magenta     (255, 0, 255, 255)     // Base area
