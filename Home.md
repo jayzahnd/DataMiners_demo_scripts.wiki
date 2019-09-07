@@ -12,3 +12,4 @@ My focus from the onset was to develop the appropriate automation features cruci
 * Implementing the mine + resource gathering + objective/victory/defeat logic (WIP).
 * Possibility to load a custom player-made level from the main menu (WIP).
 
+![DataMiners poster01](https://i.imgur.com/ON8uIbN.png)
