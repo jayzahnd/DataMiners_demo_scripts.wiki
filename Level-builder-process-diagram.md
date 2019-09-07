@@ -3,4 +3,4 @@ Once properly set up, its goal would be to allow players to draw their own level
 
 Here is a diagram illustrating how I set up the builder script, as well as how I worked around the texture read/write problem.
 
-![Level builder process diagram](https://github.com/jayzahnd/DataMiners_demo_scripts/blob/master/Level%20builder%20diagram.png)
+![Level builder process diagram](https://i.imgur.com/bPNzjPB.png)
