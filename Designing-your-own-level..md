@@ -27,3 +27,10 @@ The colour code, as listed in TerrainBuilder_02.cs is the following:
 * Dark grey   (64, 64, 64, 255)      // Rough WITH BLOCK on it
 
 * Magenta     (255, 0, 255, 255)     // Base area
+
+
+***
+
+Here is an example of what a level image would look like before being processed by the terrainbuilder script:
+
+![levemap_example_image](https://i.imgur.com/Nee8wnm.png)
