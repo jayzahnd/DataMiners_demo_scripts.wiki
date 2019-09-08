@@ -37,4 +37,4 @@ Here is an example of what a level image would look like before being processed 
 
 Once the level is built and loaded, it should correspond to the image's layout AND start centred on the base building.
 
-![properly_loaded_level](https://i.imgur.com/z9C5yrz.png)
+![properly_loaded_level](https://i.imgur.com/Mwkq8D8.png)
